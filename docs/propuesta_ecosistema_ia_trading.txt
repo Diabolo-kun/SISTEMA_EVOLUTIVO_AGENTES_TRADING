@@ -1,0 +1,74 @@
+
+================================================================================
+           SISTEMA EVOLUTIVO DE AGENTES DE TRADING (SEAT) - V1.0
+================================================================================
+
+1. CONCEPTO GENERAL
+-------------------
+El sistema consiste en un ecosistema de agentes de IA (Individuos) que compiten
+en un entorno de mercado (Cripto y Bolsa) bajo reglas de selección natural. El 
+objetivo es que, a través de múltiples generaciones, sobrevivan solo las 
+estrategias más consistentes y rentables.
+
+2. EL CICLO DE VIDA (1 SEMANA)
+------------------------------
+Cada agente opera de forma autónoma durante 7 días naturales.
+Al finalizar el ciclo, se realiza una evaluación obligatoria:
+- Registro de Capital Inicial (X).
+- Registro de Capital Final (Y).
+- Cálculo de Puntuación de Rendimiento (P).
+
+3. REGLAS DE REPRODUCCIÓN Y HERENCIA
+------------------------------------
+Para que una IA tenga descendencia, debe cumplir el hito de rentabilidad:
+Hito: Capital Final >= (X + X/2) -> (150% del capital inicial).
+
+Si se cumple el hito:
+- El agente "Padre" genera 2 agentes "Hijos".
+- El Padre transfiere el 50% de su capital actual a sus hijos (25% a cada uno).
+- Los Hijos heredan la lógica de decisión del padre con mutaciones aleatorias 
+  en sus hiperparámetros (ADN algorítmico).
+- Los Hijos operan de forma 100% independiente al Padre tras la partición.
+
+4. SISTEMA DE SUPERVIVENCIA Y PUNTOS SALVAVIDAS
+-----------------------------------------------
+- Puntos de Constancia: Si un agente termina un ciclo en positivo, gana 1 Punto.
+- Escudo Salvavidas: Con 3 Puntos, el agente obtiene un "Salvavidas".
+- Uso del Salvavidas: Si el agente tiene un ciclo negativo leve/medio que 
+  normalmente lo eliminaría, consume el Salvavidas para continuar una semana más.
+- Evaluación de Pérdidas:
+    * Pérdida Leve/Media: Evaluación por la IA de si la estrategia es válida.
+    * Pérdida Gravísima: Eliminación automática (a menos que tenga Salvavidas).
+    * Capital = 0: Eliminación fulminante e irreversible.
+
+5. LIMITACIÓN POR RECURSOS (ESPACIO EN DISCO)
+---------------------------------------------
+El hardware actúa como el "ecosistema limitado". 
+- Cada IA ocupa un espacio 's' en disco.
+- Si el disco llega a su límite de capacidad:
+    * Se activa la "Criba de Selección".
+    * El sistema compara los Ratios de Rendimiento/Riesgo de todas las IAs.
+    * Se eliminan las IAs con peor puntuación histórica para permitir el 
+      nacimiento de nuevos hijos de IAs exitosas.
+
+6. PROTOCOLO DE EMERGENCIA: MODO AHORRO ABSOLUTO
+------------------------------------------------
+Si durante el ciclo de 7 días el capital cae peligrosamente cerca de 0:
+- El agente entra en "Modo Ahorro Absoluto".
+- Cierra posiciones de alto riesgo.
+- Mueve el capital restante a activos de mínima volatilidad (Stablecoins/Cash).
+- Objetivo: Sobrevivir hasta el final del ciclo para intentar usar un Salvavidas.
+
+7. GESTIÓN DE CAPITAL POST-MORTEM
+---------------------------------
+Cuando una IA es eliminada (por pérdida total, por falta de espacio o por 
+decisión del sistema), el capital remanente se transfiere automáticamente a 
+una "Cuenta Central de Reserva".
+
+8. ENTORNO DE PRUEBAS (SANDBOX)
+-------------------------------
+El sistema incluye un modo "Paper Trading" donde:
+- Se utilizan datos del mercado en tiempo real.
+- Las operaciones son simuladas (dinero ficticio).
+- Permite evaluar la evolución de las generaciones antes de asignar capital real.
+================================================================================

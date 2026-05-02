@@ -1,0 +1,8 @@
+{
+    "cycle_days": 7,
+    "reproduction_target_multiplier": 1.5,
+    "emergency_drop_threshold": 0.2,
+    "max_disk_space_mb": 50000,
+    "initial_agent_capital": 1000,
+    "mode": "PAPER_TRADING"
+}
