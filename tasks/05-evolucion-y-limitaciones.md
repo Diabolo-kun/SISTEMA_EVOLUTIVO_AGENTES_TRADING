@@ -1,4 +1,4 @@
-# ?? Tarea 05: Evolución
-- [ ] Lógica de Mutación
-- [ ] Gestión límite de disco
+# ?? Tarea 05: Evolucion
+- [ ] Logica de Mutacion
+- [ ] Gestion limite de disco
 - [ ] Cuenta Central

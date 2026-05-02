@@ -1,16 +1,16 @@
 # Análisis de Datos
-pandas
-numpy
+pandas>=2.2.0
+numpy>=1.26.0
 
 # Conexión a Mercados
-ccxt             # La librería estándar para Criptomonedas (Binance, Coinbase, etc.)
-yfinance         # Para obtener datos gratuitos de Bolsa (Yahoo Finance)
-alpaca-trade-api # Para trading real/paper en bolsa y cripto
+ccxt>=4.2.0      # La librería estándar para Criptomonedas (Binance, Coinbase, etc.)
+yfinance>=0.2.40 # Para obtener datos gratuitos de Bolsa (Yahoo Finance)
+#alpaca-trade-api # Para trading real/paper en bolsa y cripto #incompatible con python 3.12
 
 # Inteligencia Artificial y ML
-scikit-learn
-stable-baselines3 # Para Aprendizaje por Refuerzo (Reinforcement Learning)
+scikit-learn>=1.4.0
+stable-baselines3>=2.3.0  # Para Aprendizaje por Refuerzo (Reinforcement Learning)
 
 # Utilidades
-python-dotenv    # Para gestionar las claves API en el archivo .env
-requests
+python-dotenv>=1.0.0   # Para gestionar las claves API en el archivo .env
+requests>=2.31.0

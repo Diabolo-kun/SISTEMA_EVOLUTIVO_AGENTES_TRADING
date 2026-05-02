@@ -1,9 +1,9 @@
 @echo off
-echo 🚀 Iniciando instalacion del ecosistema SEAT...
+echo _____Iniciando instalacion del ecosistema SEAT...______
 
 :: 1. Crear entorno virtual
 if not exist venv (
-    echo 📦 Creando entorno virtual...
+    echo _________Creando entorno virtual...
     python -m venv venv
 )
 
@@ -11,7 +11,7 @@ if not exist venv (
 call venv\Scripts\activate
 
 :: 3. Actualizar pip e instalar dependencias
-echo 🛠 Instalando librerias...
+echo _________ Instalando librerias...
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 
@@ -23,11 +23,11 @@ if not exist config mkdir config
 
 :: 5. Crear .env inicial
 if not exist config\.env (
-    echo 🔑 Creando plantilla .env...
+    echo _________Creando plantilla .env...
     echo BINANCE_API_KEY=tu_clave_aqui > config\.env
     echo BINANCE_SECRET_KEY=tu_secreto_aqui >> config\.env
 )
 
-echo ✅ Instalacion completada.
-echo 💡 Para empezar, escribe: venv\Scripts\activate
+echo _________Instalacion completada.
+echo --Para empezar, escribe: venv\Scripts\activate
 pause

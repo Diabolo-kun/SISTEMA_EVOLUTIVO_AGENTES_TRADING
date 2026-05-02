@@ -1,5 +1,5 @@
 # ?? Tarea 02: El Cerebro
 - [ ] ADN heredable
-- [ ] Lógica de decisión
+- [ ] Logica de decision
 - [ ] Modo Ahorro Absoluto
 - [ ] Puntos y Escudos

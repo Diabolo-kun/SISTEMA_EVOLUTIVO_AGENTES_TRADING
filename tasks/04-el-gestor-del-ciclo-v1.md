@@ -1,5 +1,5 @@
 # ?? Tarea 04: Gestor de Ciclo
-- [ ] Bucle de 7 días
-- [ ] Evaluación fin ciclo
-- [ ] Hito Reproducción (150%)
-- [ ] Eliminación por capital 0
+- [ ] Bucle de 7 dias
+- [ ] Evaluacion fin ciclo
+- [ ] Hito Reproduccion (150%)
+- [ ] Eliminacion por capital 0
