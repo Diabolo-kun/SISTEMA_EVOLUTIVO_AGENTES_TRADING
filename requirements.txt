@@ -1,0 +1,16 @@
+# Análisis de Datos
+pandas
+numpy
+
+# Conexión a Mercados
+ccxt             # La librería estándar para Criptomonedas (Binance, Coinbase, etc.)
+yfinance         # Para obtener datos gratuitos de Bolsa (Yahoo Finance)
+alpaca-trade-api # Para trading real/paper en bolsa y cripto
+
+# Inteligencia Artificial y ML
+scikit-learn
+stable-baselines3 # Para Aprendizaje por Refuerzo (Reinforcement Learning)
+
+# Utilidades
+python-dotenv    # Para gestionar las claves API en el archivo .env
+requests

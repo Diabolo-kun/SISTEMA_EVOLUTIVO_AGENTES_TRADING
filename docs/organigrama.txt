@@ -1,0 +1,21 @@
+SEAT/
+├── .git/                        # (Generado automáticamente por GitHub)
+├── data/                        # Bases de datos y archivos locales (No se sube a GitHub)
+│   ├── historical/              # Datos CSV descargados para backtesting
+│   └── state/                   # Aquí se guardarán las IAs vivas y muertas por el límite de disco
+├── docs/                        # Documentación del proyecto
+│   └── propuesta_ecosistema_ia_trading.txt  # Tu archivo de reglas inicial
+├── src/                         # El código fuente principal
+│   ├── __init__.py
+│   ├── agent.py                 # Clase 'TradingAgent' (ADN, puntos, herencia)
+│   ├── manager.py               # Gestor del ciclo de 7 días, reproducción y criba
+│   ├── execution.py             # La interfaz "Bridge" (Simulador vs API Real)[cite: 1]
+│   └── data_feed.py             # Conexión para descargar precios (Alpaca, ccxt, etc.)
+├── tests/                       # Entorno de pruebas (Sandbox)
+│   └── test_agent.py            # Scripts para probar que la IA no pierde todo por error
+├── config/                      # Configuraciones globales
+│   ├── settings.json            # Umbrales de mutación, límite de disco, etc.
+│   └── .env.example             # Plantilla para tus API Keys (sin las contraseñas reales)
+├── .gitignore                   # Archivo VITAL para no subir contraseñas ni basura a GitHub
+├── requirements.txt             # Lista de librerías (pandas, ccxt, alpaca...)
+└── main.py                      # El script que arranca todo el ecosistema
