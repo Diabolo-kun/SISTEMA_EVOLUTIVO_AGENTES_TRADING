@@ -3,14 +3,13 @@ pandas>=2.2.0
 numpy>=1.26.0
 
 # Conexión a Mercados
-ccxt>=4.2.0      # La librería estándar para Criptomonedas (Binance, Coinbase, etc.)
-yfinance>=0.2.40 # Para obtener datos gratuitos de Bolsa (Yahoo Finance)
-#alpaca-trade-api # Para trading real/paper en bolsa y cripto #incompatible con python 3.12
-
-# Inteligencia Artificial y ML
-scikit-learn>=1.4.0
-stable-baselines3>=2.3.0  # Para Aprendizaje por Refuerzo (Reinforcement Learning)
+ccxt>=4.2.0       # Librería estándar para Cripto (Binance, Coinbase, etc.)
+yfinance>=0.2.40  # Datos gratuitos de Bolsa (Yahoo Finance)
 
 # Utilidades
-python-dotenv>=1.0.0   # Para gestionar las claves API en el archivo .env
+python-dotenv>=1.0.0   # Gestión de claves API (.env)
 requests>=2.31.0
+
+# NOTA: scikit-learn y stable-baselines3 se reintroducirán en V2
+# cuando se implementen estrategias basadas en ML/RL.
+# Por ahora la lógica es puramente basada en reglas (ADN + indicadores técnicos).

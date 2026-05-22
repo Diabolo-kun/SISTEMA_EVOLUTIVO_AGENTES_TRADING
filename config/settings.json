@@ -1,8 +1,40 @@
 {
+    "_comment_general": "=== CONFIGURACIÓN GLOBAL DEL ECOSISTEMA SEAT ===",
+
+    "_comment_ciclo": "--- Parámetros del Ciclo de Vida ---",
     "cycle_days": 7,
-    "reproduction_target_multiplier": 1.5,
-    "emergency_drop_threshold": 0.2,
-    "max_disk_space_mb": 50000,
+    "cycle_candles_per_day": 24,
+
+    "_comment_poblacion": "--- Parámetros de Población ---",
+    "initial_population_size": 50,
+    "max_population": 200,
     "initial_agent_capital": 1000,
-    "mode": "PAPER_TRADING"
+
+    "_comment_evolucion": "--- Motor Evolutivo ---",
+    "reproduction_target_multiplier": 1.5,
+    "mutation_rate": 0.10,
+    "fitness_min_trades": 1,
+
+    "_comment_supervivencia": "--- Sistema de Supervivencia ---",
+    "emergency_drop_threshold": 0.20,
+    "shield_points_required": 3,
+    "bankruptcy_threshold": 0.05,
+
+    "_comment_ejecucion": "--- Ejecución y Mercado ---",
+    "mode": "BACKTEST",
+    "sandbox_commission_rate": 0.001,
+    "sandbox_slippage_pct": 0.0005,
+
+    "_comment_mercados": "--- Pool de Mercados ---",
+    "assets_pool": ["BTC/USDT", "ETH/USDT", "SOL/USDT"],
+    "data_source": "ccxt",
+    "exchange_id": "binance",
+    "ohlcv_timeframe": "1h",
+    "ohlcv_limit": 2000,
+
+    "_comment_disco": "--- Limitaciones de Recursos ---",
+    "max_disk_space_mb": 50000,
+    "state_dir": "data/state",
+    "historical_dir": "data/historical",
+    "log_dir": "data/logs"
 }

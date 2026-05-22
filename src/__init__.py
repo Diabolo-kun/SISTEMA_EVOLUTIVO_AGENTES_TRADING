@@ -1,10 +1,14 @@
 # src/__init__.py
+# =============================================================================
+# Paquete principal SEAT — Exporta las clases y módulos del ecosistema
+# =============================================================================
 
-# Exponemos las clases principales para que sean accesibles fácilmente
 from .agent import TradingAgent
 from .manager import EcosystemManager
 from .execution import ExecutionBridge
 from .data_feed import DataFeed
+from .logger import setup_logger, log_generation_summary
+from . import indicators
 
-# Definimos la versión del software
+# Versión del software
 __version__ = "1.0.0"
