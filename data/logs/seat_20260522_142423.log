@@ -1,0 +1,784 @@
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] Logger inicializado. Archivo de log: data/logs\seat_20260522_142423.log
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] ============================================================
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ]  SISTEMA EVOLUTIVO DE AGENTES DE TRADING — SEAT V1.0
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] ============================================================
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] DataFeed inicializado | Assets: ['BTC/USDT', 'ETH/USDT', 'SOL/USDT'] | Fuente: ccxt | Exchange: binance
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] ExecutionBridge inicializado | Modo: BACKTEST | Comisión: 0.10% | Slippage: 0.050%
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ] EcosystemManager inicializado
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ]   Modo: BACKTEST
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ]   Población inicial: 50
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ]   Hito reproducción: 1.5x
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ]   Tasa mutación: ±10%
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] Población sobrescrita por CLI: 10
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] Iniciando simulación desde cero...
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ] Creando Población Cero: 10 agentes con $1,000.00
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.040 vol>0.038 risk=47% SL=8% TP=24% EMA=19/29
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 954b7a4b creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.031 vol>0.009 risk=39% SL=3% TP=13% EMA=11/20
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.044 vol>0.007 risk=45% SL=7% TP=18% EMA=10/43
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.056 vol>0.033 risk=68% SL=3% TP=9% EMA=15/50
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f796b7e creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.008 vol>0.040 risk=51% SL=4% TP=9% EMA=6/30
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0838a247 creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.038 vol>0.006 risk=56% SL=7% TP=23% EMA=11/25
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.037 vol>0.037 risk=43% SL=3% TP=23% EMA=15/21
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 4bfeb82c creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.065 vol>0.035 risk=28% SL=11% TP=12% EMA=14/44
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 26d4dd04 creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.065 vol>0.009 risk=74% SL=7% TP=20% EMA=6/49
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] ADN aleatorio generado: trend>0.057 vol>0.007 risk=70% SL=8% TP=11% EMA=5/36
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 creado | Gen: 0 | Capital: $1,000.00 | Padre: NINGUNO
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ] Población Cero creada: 10 agentes vivos
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] Generando datos sintéticos para backtest...
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Generando 2000 velas sintéticas para BTC/USDT (precio inicial: $67,000.00)
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos guardados en disco: data/historical\BTC_USDT.csv (2000 filas)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ Datos sintéticos generados para BTC/USDT: 2000 velas
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Generando 2000 velas sintéticas para ETH/USDT (precio inicial: $3,500.00)
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos guardados en disco: data/historical\ETH_USDT.csv (2000 filas)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ Datos sintéticos generados para ETH/USDT: 2000 velas
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Generando 2000 velas sintéticas para SOL/USDT (precio inicial: $170.00)
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos guardados en disco: data/historical\SOL_USDT.csv (2000 filas)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ Datos sintéticos generados para SOL/USDT: 2000 velas
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] ============================================================
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] INICIALIZANDO MODO BACKTEST
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] ============================================================
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos históricos para BTC/USDT...
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos de disco para BTC/USDT: data/historical\BTC_USDT.csv
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ BTC/USDT: 2000 velas cargadas (2026-02-28 07:24:23.416674 → 2026-05-22 14:24:23.416674)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos históricos para ETH/USDT...
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos de disco para ETH/USDT: data/historical\ETH_USDT.csv
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ ETH/USDT: 2000 velas cargadas (2026-02-28 07:24:23.447589 → 2026-05-22 14:24:23.447589)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos históricos para SOL/USDT...
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Cargando datos de disco para SOL/USDT: data/historical\SOL_USDT.csv
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   ✓ SOL/USDT: 2000 velas cargadas (2026-02-28 07:24:23.476103 → 2026-05-22 14:24:23.476103)
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Iniciando índice del backtest desde el valor por defecto: 60
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] Backtest inicializado:
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   Velas disponibles: 2000
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   Vela actual: 60
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   Velas por ciclo: 168
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ]   Ciclos simulables restantes: 11
+[2026-05-22 14:24:23] [INFO    ] [SEAT.DataFeed       ] ============================================================
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] 
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] 🚀 INICIANDO EVOLUCIÓN: 2 ciclos con 10 agentes
+[2026-05-22 14:24:23] [INFO    ] [SEAT                ] 
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Manager        ] --- Ciclo Semanal Gen-0: 168 velas, 10 agentes ---
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0719 | RSI: 73.0
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    450.11 @ $      198.27 | Comisión: $0.4501 | Slippage: -0.037%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.270127 @ $198.27 | Capital usado: $450.56 | Capital restante: $549.44
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0448 | RSI: 66.3
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    564.41 @ $      198.21 | Comisión: $0.5644 | Slippage: +0.006%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 2.847483 @ $198.21 | Capital usado: $564.97 | Capital restante: $435.03
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0991 | RSI: 66.3
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    737.91 @ $      198.27 | Comisión: $0.7379 | Slippage: +0.036%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.721716 @ $198.27 | Capital usado: $738.64 | Capital restante: $261.36
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0319 | RSI: 63.6
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | bab14815 | BUY  SOL/USDT | $    392.44 @ $      192.86 | Comisión: $0.3924 | Slippage: +0.014%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 abrió posición: SOL/USDT | Qty: 2.034855 @ $192.86 | Capital usado: $392.83 | Capital restante: $607.17
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0891 | RSI: 62.4
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    697.22 @ $      192.84 | Comisión: $0.6972 | Slippage: +0.004%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.615587 @ $192.84 | Capital usado: $697.92 | Capital restante: $302.08
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → STOP LOSS en SOL/USDT | PnL: -3.96%
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | bab14815 | SELL SOL/USDT | $    376.90 @ $      185.19 | Comisión: $0.3769 | Slippage: +0.016%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 cerró posición: SOL/USDT | PnL: $-16.31 (-4.15%) | Capital: $983.69
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en SOL/USDT | PnL: -7.18%
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    417.77 @ $      183.96 | Comisión: $0.4178 | Slippage: +0.035%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-33.20 (-7.37%) | Capital: $966.80
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en SOL/USDT | PnL: -7.15%
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL SOL/USDT | $    524.02 @ $      184.01 | Comisión: $0.5240 | Slippage: +0.010%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-41.47 (-7.34%) | Capital: $958.53
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en SOL/USDT | PnL: -7.18%
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL SOL/USDT | $    684.91 @ $      183.95 | Comisión: $0.6849 | Slippage: -0.041%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-54.42 (-7.37%) | Capital: $945.58
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0470 | RSI: 54.6
+[2026-05-22 14:24:23] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    435.16 @ $      188.12 | Comisión: $0.4352 | Slippage: -0.022%
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.313187 @ $188.12 | Capital usado: $435.60 | Capital restante: $531.20
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:23] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.Manager        ]   Día 1/7: 10 agentes activos
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0723 | RSI: 31.4
+[2026-05-22 14:24:24] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  ETH/USDT | $    697.75 @ $    3,196.52 | Comisión: $0.6977 | Slippage: -0.018%
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: ETH/USDT | Qty: 0.218284 @ $3,196.52 | Capital usado: $698.45 | Capital restante: $247.13
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en ETH/USDT | Fuerza: 0.0394 | RSI: 30.4
+[2026-05-22 14:24:24] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  ETH/USDT | $    541.00 @ $    3,161.10 | Comisión: $0.5410 | Slippage: -0.010%
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: ETH/USDT | Qty: 0.171143 @ $3,161.10 | Capital usado: $541.54 | Capital restante: $416.99
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:24] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en SOL/USDT | PnL: 13.12%
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    788.74 @ $      218.11 | Comisión: $0.7887 | Slippage: -0.016%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $+90.03 (12.90%) | Capital: $1,090.03
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0851 | RSI: 67.5
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    759.99 @ $      219.15 | Comisión: $0.7600 | Slippage: -0.021%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.467995 @ $219.15 | Capital usado: $760.75 | Capital restante: $329.28
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Manager        ]   Día 2/7: 10 agentes activos
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → TAKE PROFIT en SOL/USDT | PnL: 20.36%
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    523.75 @ $      226.36 | Comisión: $0.5238 | Slippage: +0.027%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $+87.63 (20.12%) | Capital: $1,054.43
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0863 | RSI: 77.0
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    474.60 @ $      230.29 | Comisión: $0.4746 | Slippage: +0.042%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.060923 @ $230.29 | Capital usado: $475.08 | Capital restante: $579.35
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en SOL/USDT | PnL: 14.29%
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    868.63 @ $      250.39 | Comisión: $0.8686 | Slippage: -0.030%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $+107.01 (14.07%) | Capital: $1,197.04
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → TAKE PROFIT en SOL/USDT | PnL: 18.74%
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    563.56 @ $      273.42 | Comisión: $0.5636 | Slippage: +0.011%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $+87.92 (18.51%) | Capital: $1,142.35
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.1417 | RSI: 76.4
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    514.18 @ $      271.11 | Comisión: $0.5142 | Slippage: -0.011%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 1.896565 @ $271.11 | Capital usado: $514.69 | Capital restante: $627.66
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.1128 | RSI: 67.1
+[2026-05-22 14:24:25] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    834.60 @ $      266.01 | Comisión: $0.8346 | Slippage: +0.038%
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.137478 @ $266.01 | Capital usado: $835.44 | Capital restante: $361.60
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.Manager        ]   Día 3/7: 10 agentes activos
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:25] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.Manager        ]   Día 4/7: 10 agentes activos
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:26] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en SOL/USDT | PnL: 13.05%
+[2026-05-22 14:24:27] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    943.50 @ $      300.71 | Comisión: $0.9435 | Slippage: +0.004%
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $+107.12 (12.82%) | Capital: $1,304.16
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Manager        ]   Día 5/7: 10 agentes activos
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → TAKE PROFIT en ETH/USDT | PnL: 21.07%
+[2026-05-22 14:24:27] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL ETH/USDT | $    844.73 @ $    3,868.22 | Comisión: $0.8447 | Slippage: +0.043%
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: ETH/USDT | PnL: $+145.44 (20.82%) | Capital: $1,091.02
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → TAKE PROFIT en ETH/USDT | PnL: 25.65%
+[2026-05-22 14:24:27] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL ETH/USDT | $    679.77 @ $    3,970.23 | Comisión: $0.6798 | Slippage: +0.044%
+[2026-05-22 14:24:27] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: ETH/USDT | PnL: $+137.55 (25.40%) | Capital: $1,096.08
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en ETH/USDT | Fuerza: 0.0626 | RSI: 65.7
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  ETH/USDT | $    909.29 @ $    3,972.57 | Comisión: $0.9093 | Slippage: +0.015%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: ETH/USDT | Qty: 0.228892 @ $3,972.57 | Capital usado: $910.20 | Capital restante: $393.96
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0689 | RSI: 64.3
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  ETH/USDT | $    805.07 @ $    3,986.46 | Comisión: $0.8051 | Slippage: +0.006%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: ETH/USDT | Qty: 0.201951 @ $3,986.46 | Capital usado: $805.87 | Capital restante: $285.14
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Manager        ]   Día 6/7: 10 agentes activos
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en ETH/USDT | PnL: -8.63%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL ETH/USDT | $    735.59 @ $    3,641.51 | Comisión: $0.7356 | Slippage: -0.025%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: ETH/USDT | PnL: $-71.02 (-8.81%) | Capital: $1,019.99
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → STOP LOSS en ETH/USDT | PnL: -8.31%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL ETH/USDT | $    833.72 @ $    3,642.31 | Comisión: $0.8337 | Slippage: -0.002%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: ETH/USDT | PnL: $-77.32 (-8.49%) | Capital: $1,226.85
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en SOL/USDT | PnL: -7.71%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    474.54 @ $      250.12 | Comisión: $0.4745 | Slippage: -0.035%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-40.63 (-7.89%) | Capital: $1,101.72
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0441 | RSI: 30.2
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    495.89 @ $      243.94 | Comisión: $0.4959 | Slippage: -0.001%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.032814 @ $243.94 | Capital usado: $496.39 | Capital restante: $605.33
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0602 | RSI: 35.1
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    855.38 @ $      244.03 | Comisión: $0.8554 | Slippage: -0.037%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.505231 @ $244.03 | Capital usado: $856.24 | Capital restante: $370.61
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0707 | RSI: 35.0
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    752.66 @ $      238.05 | Comisión: $0.7527 | Slippage: +0.016%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.161806 @ $238.05 | Capital usado: $753.41 | Capital restante: $266.58
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0411 | RSI: 33.0
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    618.64 @ $      228.11 | Comisión: $0.6186 | Slippage: -0.031%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 2.711994 @ $228.11 | Capital usado: $619.25 | Capital restante: $476.82
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en SOL/USDT | PnL: -8.11%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    455.66 @ $      224.11 | Comisión: $0.4557 | Slippage: -0.016%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-41.19 (-8.30%) | Capital: $1,060.53
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → STOP LOSS en SOL/USDT | PnL: -8.15%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    785.70 @ $      224.10 | Comisión: $0.7857 | Slippage: +0.024%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $-71.33 (-8.33%) | Capital: $1,155.52
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0821 | RSI: 24.1
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    477.35 @ $      223.38 | Comisión: $0.4774 | Slippage: -0.006%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.136926 @ $223.38 | Capital usado: $477.83 | Capital restante: $582.70
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.1060 | RSI: 29.2
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    805.65 @ $      223.47 | Comisión: $0.8057 | Slippage: +0.045%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.605197 @ $223.47 | Capital usado: $806.46 | Capital restante: $349.06
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en SOL/USDT | PnL: -7.75%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL SOL/USDT | $    694.36 @ $      219.59 | Comisión: $0.6944 | Slippage: -0.008%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-59.74 (-7.93%) | Capital: $960.25
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.1280 | RSI: 29.2
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    708.58 @ $      213.69 | Comisión: $0.7086 | Slippage: -0.010%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.315874 @ $213.69 | Capital usado: $709.28 | Capital restante: $250.97
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en SOL/USDT | PnL: -7.75%
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL SOL/USDT | $    570.71 @ $      210.43 | Comisión: $0.5707 | Slippage: -0.002%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-49.11 (-7.93%) | Capital: $1,046.97
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0619 | RSI: 31.7
+[2026-05-22 14:24:28] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    590.92 @ $      215.02 | Comisión: $0.5909 | Slippage: -0.017%
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 2.748241 @ $215.02 | Capital usado: $591.51 | Capital restante: $455.46
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:28] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   Día 7/7: 10 agentes activos
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ==================================================
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] EVALUACIÓN DE GENERACIÓN 0
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ==================================================
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   954b7a4b | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   bab14815 | Capital: $    983.69 | PnL: -1.6% | Fitness: -8.1549 | Trades: 2 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-28.60 (-5.99%) | Capital: $1,031.93
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   d9f7279f | Capital: $  1,031.93 | PnL: +3.2% | Fitness: +2.6608 | Trades: 12 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   0f796b7e | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   0838a247 | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-13.77 (-2.33%) | Capital: $1,033.19
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   0f265da3 | Capital: $  1,033.19 | PnL: +3.3% | Fitness: +4.1493 | Trades: 8 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   4bfeb82c | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   26d4dd04 | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-12.22 (-1.72%) | Capital: $948.03
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   5470ac1f | Capital: $    948.03 | PnL: -5.2% | Fitness: -5.1971 | Trades: 10 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $-48.57 (-6.02%) | Capital: $1,106.94
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   5d87f6b3 | Capital: $  1,106.94 | PnL: +10.7% | Fitness: +8.9120 | Trades: 12 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ╔══════════════════════════════════════════════════════╗
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  📊 RESUMEN GENERACIÓN 0                             ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ╠══════════════════════════════════════════════════════╣
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  👥 Población:         10 agentes vivos            ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  🐣 Nacimientos:        0 este ciclo                ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  💀 Muertes:            0 este ciclo                ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  🛡️  Con escudo:         0 agentes protegidos       ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  😴 Hibernando:         0 en modo emergencia       ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ╠══════════════════════════════════════════════════════╣
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  💰 Capital Total: $     10,103.79              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  📈 Capital Medio: $      1,010.38              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  🏆 Mejor Capital: $      1,106.94              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  📉 Peor Capital:  $        948.03              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  🎯 Fitness Medio:         0.4740              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ║  🏦 Reserva Central: $        0.00              ║
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] ╚══════════════════════════════════════════════════════╝
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] Estado guardado: 10 agentes en data/state/
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] 💾 Estado global del ecosistema guardado con éxito en data/state\ecosystem_state.json
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Manager        ] --- Ciclo Semanal Gen-1: 168 velas, 10 agentes ---
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0553 | RSI: 56.0
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  ETH/USDT | $    464.48 @ $    4,086.52 | Comisión: $0.4645 | Slippage: -0.010%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: ETH/USDT | Qty: 0.113661 @ $4,086.52 | Capital usado: $464.94 | Capital restante: $566.99
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0603 | RSI: 27.5
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    583.14 @ $      199.87 | Comisión: $0.5831 | Slippage: -0.036%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 2.917578 @ $199.87 | Capital usado: $583.73 | Capital restante: $449.47
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.1372 | RSI: 27.5
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    699.56 @ $      199.80 | Comisión: $0.6996 | Slippage: +0.001%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.501265 @ $199.80 | Capital usado: $700.26 | Capital restante: $247.77
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.1177 | RSI: 25.4
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    771.79 @ $      199.85 | Comisión: $0.7718 | Slippage: -0.024%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 3.861866 @ $199.85 | Capital usado: $772.56 | Capital restante: $334.39
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0333 | RSI: 36.1
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | bab14815 | BUY  SOL/USDT | $    386.04 @ $      198.76 | Comisión: $0.3860 | Slippage: +0.008%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 abrió posición: SOL/USDT | Qty: 1.942268 @ $198.76 | Capital usado: $386.42 | Capital restante: $597.27
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → STOP LOSS en SOL/USDT | PnL: -4.13%
+[2026-05-22 14:24:29] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | bab14815 | SELL SOL/USDT | $    370.12 @ $      190.50 | Comisión: $0.3701 | Slippage: +0.029%
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 cerró posición: SOL/USDT | PnL: $-16.67 (-4.31%) | Capital: $967.02
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.Manager        ]   Día 1/7: 10 agentes activos
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:29] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Manager        ]   Día 2/7: 10 agentes activos
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en SOL/USDT | PnL: 12.50%
+[2026-05-22 14:24:30] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    868.26 @ $      224.75 | Comisión: $0.8683 | Slippage: +0.036%
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $+94.84 (12.28%) | Capital: $1,201.78
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en BTC/USDT | Fuerza: 0.0600 | RSI: 28.1
+[2026-05-22 14:24:30] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  BTC/USDT | $    837.91 @ $   60,211.59 | Comisión: $0.8379 | Slippage: +0.012%
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: BTC/USDT | Qty: 0.013916 @ $60,211.59 | Capital usado: $838.75 | Capital restante: $363.04
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → TAKE PROFIT en ETH/USDT | PnL: 19.88%
+[2026-05-22 14:24:30] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL ETH/USDT | $    556.82 @ $    4,897.98 | Comisión: $0.5568 | Slippage: -0.019%
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: ETH/USDT | PnL: $+91.32 (19.64%) | Capital: $1,123.25
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en BTC/USDT | Fuerza: 0.0548 | RSI: 38.0
+[2026-05-22 14:24:30] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  BTC/USDT | $    505.58 @ $   60,943.09 | Comisión: $0.5056 | Slippage: -0.040%
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: BTC/USDT | Qty: 0.008296 @ $60,943.09 | Capital usado: $506.08 | Capital restante: $617.16
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:30] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Manager        ]   Día 3/7: 10 agentes activos
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en SOL/USDT | PnL: -7.12%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL SOL/USDT | $    541.59 @ $      185.60 | Comisión: $0.5416 | Slippage: +0.014%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-42.68 (-7.31%) | Capital: $990.52
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en SOL/USDT | PnL: -7.09%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL SOL/USDT | $    649.94 @ $      185.60 | Comisión: $0.6499 | Slippage: +0.019%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-50.97 (-7.28%) | Capital: $897.06
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en ETH/USDT | Fuerza: 0.0383 | RSI: 70.5
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  ETH/USDT | $    559.06 @ $    5,428.80 | Comisión: $0.5591 | Slippage: +0.021%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: ETH/USDT | Qty: 0.102980 @ $5,428.80 | Capital usado: $559.61 | Capital restante: $430.90
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en ETH/USDT | Fuerza: 0.1011 | RSI: 70.5
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  ETH/USDT | $    661.95 @ $    5,428.59 | Comisión: $0.6619 | Slippage: +0.017%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: ETH/USDT | Qty: 0.121937 @ $5,428.59 | Capital usado: $662.61 | Capital restante: $234.45
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en BTC/USDT | PnL: -7.14%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL BTC/USDT | $    469.49 @ $   56,574.49 | Comisión: $0.4695 | Slippage: +0.032%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: BTC/USDT | PnL: $-37.07 (-7.32%) | Capital: $1,086.18
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0627 | RSI: 55.2
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  ETH/USDT | $    488.90 @ $    5,183.21 | Comisión: $0.4889 | Slippage: -0.028%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: ETH/USDT | Qty: 0.094323 @ $5,183.21 | Capital usado: $489.39 | Capital restante: $596.80
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en ETH/USDT | PnL: -7.46%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL ETH/USDT | $    517.34 @ $    5,023.14 | Comisión: $0.5173 | Slippage: +0.012%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: ETH/USDT | PnL: $-42.79 (-7.65%) | Capital: $947.73
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en ETH/USDT | PnL: -7.46%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL ETH/USDT | $    612.58 @ $    5,022.06 | Comisión: $0.6126 | Slippage: +0.034%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: ETH/USDT | PnL: $-50.64 (-7.64%) | Capital: $846.42
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0548 | RSI: 35.0
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    534.91 @ $      173.34 | Comisión: $0.5349 | Slippage: +0.040%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 3.085877 @ $173.34 | Capital usado: $535.44 | Capital restante: $412.29
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.1144 | RSI: 35.0
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    624.58 @ $      173.27 | Comisión: $0.6246 | Slippage: -0.002%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.604584 @ $173.27 | Capital usado: $625.21 | Capital restante: $221.22
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0368 | RSI: 37.9
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | bab14815 | BUY  SOL/USDT | $    379.49 @ $      177.49 | Comisión: $0.3795 | Slippage: +0.038%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 abrió posición: SOL/USDT | Qty: 2.138130 @ $177.49 | Capital usado: $379.87 | Capital restante: $587.14
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en ETH/USDT | PnL: -7.00%
+[2026-05-22 14:24:31] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL ETH/USDT | $    454.68 @ $    4,818.15 | Comisión: $0.4547 | Slippage: -0.048%
+[2026-05-22 14:24:31] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: ETH/USDT | PnL: $-35.16 (-7.18%) | Capital: $1,051.02
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Manager        ]   Día 4/7: 10 agentes activos
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0564 | RSI: 46.2
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    473.07 @ $      182.40 | Comisión: $0.4731 | Slippage: +0.044%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.593599 @ $182.40 | Capital usado: $473.54 | Capital restante: $577.48
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → STOP LOSS en BTC/USDT | PnL: -8.41%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL BTC/USDT | $    767.41 @ $   55,121.12 | Comisión: $0.7674 | Slippage: -0.045%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: BTC/USDT | PnL: $-72.10 (-8.60%) | Capital: $1,129.68
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 → STOP LOSS en SOL/USDT | PnL: -4.16%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | bab14815 | SELL SOL/USDT | $    363.72 @ $      170.06 | Comisión: $0.3637 | Slippage: -0.028%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente bab14815 cerró posición: SOL/USDT | PnL: $-16.52 (-4.35%) | Capital: $950.50
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en SOL/USDT | PnL: -8.85%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    431.19 @ $      166.23 | Comisión: $0.4312 | Slippage: -0.015%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-42.79 (-9.04%) | Capital: $1,008.23
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0607 | RSI: 35.3
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    787.64 @ $      166.27 | Comisión: $0.7876 | Slippage: -0.013%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 4.737088 @ $166.27 | Capital usado: $788.43 | Capital restante: $341.26
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0645 | RSI: 29.0
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  SOL/USDT | $    453.81 @ $      161.22 | Comisión: $0.4538 | Slippage: +0.029%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: SOL/USDT | Qty: 2.814902 @ $161.22 | Capital usado: $454.26 | Capital restante: $553.97
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en SOL/USDT | PnL: -7.02%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL SOL/USDT | $    497.35 @ $      161.13 | Comisión: $0.4974 | Slippage: -0.023%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-38.59 (-7.21%) | Capital: $909.14
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en SOL/USDT | PnL: -6.98%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL SOL/USDT | $    580.95 @ $      161.13 | Comisión: $0.5810 | Slippage: -0.022%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-44.84 (-7.17%) | Capital: $801.59
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en SOL/USDT | Fuerza: 0.0976 | RSI: 33.5
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  SOL/USDT | $    591.50 @ $      160.77 | Comisión: $0.5915 | Slippage: -0.043%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: SOL/USDT | Qty: 3.679174 @ $160.77 | Capital usado: $592.09 | Capital restante: $209.50
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0401 | RSI: 33.4
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  SOL/USDT | $    513.13 @ $      157.57 | Comisión: $0.5131 | Slippage: -0.007%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: SOL/USDT | Qty: 3.256486 @ $157.57 | Capital usado: $513.64 | Capital restante: $395.50
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → STOP LOSS en SOL/USDT | PnL: -7.92%
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    725.25 @ $      153.09 | Comisión: $0.7252 | Slippage: -0.004%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $-63.90 (-8.11%) | Capital: $1,065.78
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.1021 | RSI: 30.5
+[2026-05-22 14:24:32] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    743.08 @ $      153.81 | Comisión: $0.7431 | Slippage: -0.030%
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 4.831305 @ $153.81 | Capital usado: $743.83 | Capital restante: $321.95
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.Manager        ]   Día 5/7: 10 agentes activos
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:32] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en SOL/USDT | PnL: -7.57%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL SOL/USDT | $    419.48 @ $      148.99 | Comisión: $0.4195 | Slippage: +0.022%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: SOL/USDT | PnL: $-35.21 (-7.75%) | Capital: $973.03
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en SOL/USDT | PnL: -7.31%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL SOL/USDT | $    548.27 @ $      148.96 | Comisión: $0.5483 | Slippage: +0.038%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: SOL/USDT | PnL: $-44.37 (-7.49%) | Capital: $757.22
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0783 | RSI: 28.1
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  ETH/USDT | $    437.96 @ $    4,153.01 | Comisión: $0.4380 | Slippage: +0.014%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: ETH/USDT | Qty: 0.105457 @ $4,153.01 | Capital usado: $438.40 | Capital restante: $534.62
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en ETH/USDT | Fuerza: 0.1006 | RSI: 32.8
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  ETH/USDT | $    558.76 @ $    4,154.08 | Comisión: $0.5588 | Slippage: -0.040%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: ETH/USDT | Qty: 0.134508 @ $4,154.08 | Capital usado: $559.32 | Capital restante: $197.90
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → STOP LOSS en SOL/USDT | PnL: -7.38%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 0f265da3 | SELL SOL/USDT | $    475.25 @ $      145.91 | Comisión: $0.4753 | Slippage: +0.021%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: SOL/USDT | PnL: $-38.86 (-7.57%) | Capital: $870.28
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 → SEÑAL BUY en ETH/USDT | Fuerza: 0.0500 | RSI: 29.4
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 0f265da3 | BUY  ETH/USDT | $    491.19 @ $    3,981.73 | Comisión: $0.4912 | Slippage: -0.038%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 abrió posición: ETH/USDT | Qty: 0.123361 @ $3,981.73 | Capital usado: $491.68 | Capital restante: $378.60
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Manager        ]   Día 6/7: 10 agentes activos
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → STOP LOSS en ETH/USDT | PnL: -7.13%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL ETH/USDT | $    406.73 @ $    3,856.40 | Comisión: $0.4067 | Slippage: +0.012%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: ETH/USDT | PnL: $-32.08 (-7.32%) | Capital: $940.95
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → STOP LOSS en ETH/USDT | PnL: -7.16%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL ETH/USDT | $    518.78 @ $    3,856.60 | Comisión: $0.5188 | Slippage: +0.006%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: ETH/USDT | PnL: $-41.06 (-7.34%) | Capital: $716.16
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0741 | RSI: 27.7
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | d9f7279f | BUY  ETH/USDT | $    423.53 @ $    3,752.34 | Comisión: $0.4235 | Slippage: +0.011%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f abrió posición: ETH/USDT | Qty: 0.112870 @ $3,752.34 | Capital usado: $423.95 | Capital restante: $517.00
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → SEÑAL BUY en ETH/USDT | Fuerza: 0.0979 | RSI: 31.5
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5470ac1f | BUY  ETH/USDT | $    528.46 @ $    3,752.64 | Comisión: $0.5285 | Slippage: -0.019%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f abrió posición: ETH/USDT | Qty: 0.140824 @ $3,752.64 | Capital usado: $528.99 | Capital restante: $187.17
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en SOL/USDT | PnL: 12.03%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    832.48 @ $      172.29 | Comisión: $0.8325 | Slippage: +0.013%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $+87.82 (11.81%) | Capital: $1,153.60
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en ETH/USDT | Fuerza: 0.0689 | RSI: 38.8
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  ETH/USDT | $    804.32 @ $    3,913.37 | Comisión: $0.8043 | Slippage: -0.023%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: ETH/USDT | Qty: 0.205530 @ $3,913.37 | Capital usado: $805.12 | Capital restante: $348.48
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → TAKE PROFIT en ETH/USDT | PnL: 12.04%
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL ETH/USDT | $    901.18 @ $    4,382.88 | Comisión: $0.9012 | Slippage: +0.041%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: ETH/USDT | PnL: $+95.16 (11.82%) | Capital: $1,248.76
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → SEÑAL BUY en SOL/USDT | Fuerza: 0.0634 | RSI: 67.0
+[2026-05-22 14:24:33] [INFO    ] [SEAT.Execution      ] 🟢 TRADE | 5d87f6b3 | BUY  SOL/USDT | $    870.66 @ $      177.57 | Comisión: $0.8707 | Slippage: +0.049%
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 abrió posición: SOL/USDT | Qty: 4.903304 @ $177.57 | Capital usado: $871.54 | Capital restante: $377.23
+[2026-05-22 14:24:33] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f → TAKE PROFIT en ETH/USDT | PnL: 18.43%
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | d9f7279f | SELL ETH/USDT | $    501.60 @ $    4,443.58 | Comisión: $0.5016 | Slippage: +0.010%
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente d9f7279f cerró posición: ETH/USDT | PnL: $+77.14 (18.20%) | Capital: $1,018.09
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f → TAKE PROFIT en ETH/USDT | PnL: 20.64%
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5470ac1f | SELL ETH/USDT | $    637.55 @ $    4,525.58 | Comisión: $0.6376 | Slippage: +0.038%
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente 5470ac1f cerró posición: ETH/USDT | PnL: $+107.92 (20.40%) | Capital: $824.09
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 → STOP LOSS en SOL/USDT | PnL: -9.43%
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Execution      ] 🔴 TRADE | 5d87f6b3 | SELL SOL/USDT | $    788.55 @ $      160.80 | Comisión: $0.7885 | Slippage: -0.010%
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente 5d87f6b3 cerró posición: SOL/USDT | PnL: $-83.77 (-9.61%) | Capital: $1,164.99
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.DataFeed       ] Datos obtenidos para 3/3 assets
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   Día 7/7: 10 agentes activos
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ==================================================
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] EVALUACIÓN DE GENERACIÓN 1
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ==================================================
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   954b7a4b | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   bab14815 | Capital: $    950.50 | PnL: -5.0% | Fitness: -8.2503 | Trades: 6 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   d9f7279f | Capital: $  1,018.09 | PnL: +1.8% | Fitness: +0.6959 | Trades: 26 | Puntos: 1 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   0f796b7e | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   0838a247 | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Agent          ] Agente 0f265da3 cerró posición: ETH/USDT | PnL: $+51.04 (10.38%) | Capital: $921.32
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   0f265da3 | Capital: $    921.32 | PnL: -7.9% | Fitness: -4.3712 | Trades: 18 | Puntos: 1 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   4bfeb82c | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   26d4dd04 | Capital: $  1,000.00 | PnL: +0.0% | Fitness: +0.0000 | Trades: 0 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   5470ac1f | Capital: $    824.09 | PnL: -17.6% | Fitness: -7.9961 | Trades: 22 | Puntos: 0 | Escudo: ✗
+[2026-05-22 14:24:34] [DEBUG   ] [SEAT.Manager        ]   5d87f6b3 | Capital: $  1,164.99 | PnL: +16.5% | Fitness: +6.8745 | Trades: 24 | Puntos: 1 | Escudo: ✗
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ╔══════════════════════════════════════════════════════╗
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  📊 RESUMEN GENERACIÓN 1                             ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ╠══════════════════════════════════════════════════════╣
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  👥 Población:         10 agentes vivos            ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  🐣 Nacimientos:        0 este ciclo                ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  💀 Muertes:            0 este ciclo                ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  🛡️  Con escudo:         0 agentes protegidos       ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  😴 Hibernando:         0 en modo emergencia       ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ╠══════════════════════════════════════════════════════╣
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  💰 Capital Total: $      9,878.98              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  📈 Capital Medio: $        987.90              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  🏆 Mejor Capital: $      1,164.99              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  📉 Peor Capital:  $        824.09              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  🎯 Fitness Medio:        -2.6094              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ║  🏦 Reserva Central: $        0.00              ║
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] ╚══════════════════════════════════════════════════════╝
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] Estado guardado: 10 agentes en data/state/
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] 💾 Estado global del ecosistema guardado con éxito en data/state\ecosystem_state.json
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] 
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] ============================================================
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]  SIMULACIÓN COMPLETADA
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] ============================================================
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] Estado guardado: 10 agentes en data/state/
+[2026-05-22 14:24:34] [INFO    ] [SEAT.Manager        ] 💾 Estado global del ecosistema guardado con éxito en data/state\ecosystem_state.json
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Generaciones completadas: 2
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Agentes vivos: 10
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Capital total: $9,878.98
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Capital medio: $987.90
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Mejor fitness: +6.8745
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Reserva central: $0.00
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Operaciones totales: 91
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Comisiones pagadas: $55.4968
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   Volumen operado: $55,496.38
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] 
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] 🏆 TOP 5 AGENTES:
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   #1 5d87f6b3 | Gen-0 | Capital: $1,164.99 | Fitness: +6.8745 | Trades: 24 | ADN: trend>0.057 vol>0.007 risk=70% SL=8% TP=11% EMA=5/36
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   #2 d9f7279f | Gen-0 | Capital: $1,018.09 | Fitness: +0.6959 | Trades: 26 | ADN: trend>0.044 vol>0.007 risk=45% SL=7% TP=18% EMA=10/43
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   #3 954b7a4b | Gen-0 | Capital: $1,000.00 | Fitness: +0.0000 | Trades: 0 | ADN: trend>0.040 vol>0.038 risk=47% SL=8% TP=24% EMA=19/29
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   #4 0f796b7e | Gen-0 | Capital: $1,000.00 | Fitness: +0.0000 | Trades: 0 | ADN: trend>0.056 vol>0.033 risk=68% SL=3% TP=9% EMA=15/50
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ]   #5 0838a247 | Gen-0 | Capital: $1,000.00 | Fitness: +0.0000 | Trades: 0 | ADN: trend>0.008 vol>0.040 risk=51% SL=4% TP=9% EMA=6/30
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] 
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] Puedes restaurar esta simulación con: python main.py --restore
+[2026-05-22 14:24:34] [INFO    ] [SEAT                ] ============================================================

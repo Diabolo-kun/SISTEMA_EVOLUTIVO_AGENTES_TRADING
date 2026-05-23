@@ -25,6 +25,7 @@ import json
 import logging
 import pandas as pd
 import numpy as np
+import ccxt
 from datetime import datetime
 
 logger = logging.getLogger("SEAT.DataFeed")
@@ -83,24 +84,28 @@ class DataFeed:
         """
         Inicializa la conexión al exchange de forma lazy (solo cuando se necesita).
         Usa ccxt para conectar a Binance, Coinbase, etc.
-
-        REVISIÓN: Por ahora solo soporta exchanges de ccxt. Para yfinance
-        (acciones), se necesitaría un adaptador adicional.
         """
         if self._exchange is None:
             try:
                 import ccxt
-                exchange_class = getattr(ccxt, self.exchange_id)
+            except ImportError:
+                logger.critical("La librería 'ccxt' no está instalada. Ejecute 'pip install ccxt' antes de continuar.")
+                raise ImportError("ccxt no está instalado.")
+
+            exchange_id_clean = self.exchange_id.lower()
+            if not hasattr(ccxt, exchange_id_clean):
+                logger.error(f"El exchange '{self.exchange_id}' no está soportado o no existe en ccxt.")
+                raise ValueError(f"Exchange '{self.exchange_id}' no soportado en ccxt.")
+
+            try:
+                exchange_class = getattr(ccxt, exchange_id_clean)
                 self._exchange = exchange_class({
                     'enableRateLimit': True,  # ccxt gestiona rate limiting automáticamente
                     'timeout': 30000,
                 })
-                logger.info(f"Conexión establecida con exchange: {self.exchange_id}")
-            except ImportError:
-                logger.error("ccxt no está instalado. Ejecuta: pip install ccxt")
-                raise
+                logger.info(f"Conexión lazy establecida con exchange ccxt: {exchange_id_clean}")
             except Exception as e:
-                logger.error(f"Error conectando al exchange {self.exchange_id}: {e}")
+                logger.error(f"Error crítico al instanciar el exchange {exchange_id_clean} en ccxt: {e}")
                 raise
 
         return self._exchange
@@ -113,6 +118,8 @@ class DataFeed:
                         limit: int = None) -> pd.DataFrame:
         """
         Descarga datos OHLCV (Open, High, Low, Close, Volume) desde el exchange.
+        Implementa reintentos automáticos con backoff exponencial para soportar
+        pérdidas temporales de conexión (útil en reinicios del sistema).
 
         Parámetros:
             asset: Par de trading (ej: 'BTC/USDT')
@@ -121,46 +128,67 @@ class DataFeed:
 
         Retorna:
             DataFrame con columnas: ['timestamp', 'open', 'high', 'low', 'close', 'volume']
-
-        REVISIÓN: Si la API falla, se intenta cargar datos del caché local en disco.
         """
         timeframe = timeframe or self.timeframe
         limit = limit or self.ohlcv_limit
 
-        try:
-            exchange = self._get_exchange()
+        max_retries = 5
+        retry_delay = 5  # Retraso inicial de 5 segundos
 
-            logger.debug(f"Descargando {limit} velas {timeframe} para {asset}...")
+        for attempt in range(max_retries):
+            try:
+                exchange = self._get_exchange()
+                import ccxt  # para las excepciones
 
-            # ccxt retorna lista de listas: [[timestamp, O, H, L, C, V], ...]
-            raw_ohlcv = exchange.fetch_ohlcv(asset, timeframe, limit=limit)
+                logger.debug(f"Descargando {limit} velas {timeframe} para {asset} (Intento {attempt + 1}/{max_retries})...")
+                raw_ohlcv = exchange.fetch_ohlcv(asset, timeframe, limit=limit)
 
-            if not raw_ohlcv:
-                logger.warning(f"No se recibieron datos para {asset}")
-                return pd.DataFrame()
+                if not raw_ohlcv:
+                    logger.warning(f"El exchange retornó datos vacíos para {asset} en intento {attempt + 1}")
+                    return pd.DataFrame()
 
-            # Convertir a DataFrame
-            df = pd.DataFrame(
-                raw_ohlcv,
-                columns=['timestamp', 'open', 'high', 'low', 'close', 'volume']
-            )
+                # Convertir a DataFrame
+                df = pd.DataFrame(
+                    raw_ohlcv,
+                    columns=['timestamp', 'open', 'high', 'low', 'close', 'volume']
+                )
 
-            # Convertir timestamp de milisegundos a datetime
-            df['timestamp'] = pd.to_datetime(df['timestamp'], unit='ms')
+                # Convertir timestamp de milisegundos a datetime
+                df['timestamp'] = pd.to_datetime(df['timestamp'], unit='ms')
 
-            # Asegurar tipos numéricos
-            for col in ['open', 'high', 'low', 'close', 'volume']:
-                df[col] = pd.to_numeric(df[col], errors='coerce')
+                # Asegurar tipos numéricos
+                for col in ['open', 'high', 'low', 'close', 'volume']:
+                    df[col] = pd.to_numeric(df[col], errors='coerce')
 
-            logger.debug(f"Descargadas {len(df)} velas para {asset} "
-                         f"({df['timestamp'].iloc[0]} → {df['timestamp'].iloc[-1]})")
+                logger.debug(f"Descargadas {len(df)} velas para {asset} "
+                             f"({df['timestamp'].iloc[0]} → {df['timestamp'].iloc[-1]})")
 
-            return df
+                return df
 
-        except Exception as e:
-            logger.error(f"Error descargando datos de {asset}: {e}")
-            # Intentar cargar desde disco como fallback
-            return self._load_from_disk(asset)
+            except Exception as e:
+                # Verificar si es una excepción de ccxt (de red) o una excepción general de red
+                # ccxt unifica sus errores de red en ccxt.NetworkError
+                is_network_error = isinstance(e, (ccxt.NetworkError, ccxt.RequestTimeout))
+
+                # También comprobamos si el mensaje de error indica problemas de conexión/timeout
+                err_msg = str(e).lower()
+                if "connection" in err_msg or "timeout" in err_msg or "network" in err_msg or "disconnected" in err_msg:
+                    is_network_error = True
+
+                if is_network_error and attempt < max_retries - 1:
+                    logger.warning(
+                        f"Fallo de conexión o red descargando datos de {asset}: {e}. "
+                        f"Reintentando en {retry_delay}s (Intento {attempt + 1}/{max_retries})..."
+                    )
+                    time.sleep(retry_delay)
+                    retry_delay *= 2  # Backoff exponencial: 5s, 10s, 20s, 40s...
+                else:
+                    logger.error(f"Error no recuperable o reintentos agotados descargando {asset}: {e}")
+                    break
+
+        # Fallback: intentar cargar datos antiguos del disco
+        logger.info(f"Intentando cargar fallback local de disco para {asset} debido al fallo en la descarga...")
+        return self._load_from_disk(asset)
 
     def _load_from_disk(self, asset: str) -> pd.DataFrame:
         """
@@ -281,17 +309,18 @@ class DataFeed:
     # MODO BACKTEST — Simulación con Datos Históricos
     # =========================================================================
 
-    def initialize_backtest(self):
+    def initialize_backtest(self, restore_index: int = None):
         """
         Prepara los datos históricos para simulación de backtesting.
 
         Descarga (o carga de disco) los datos completos para todos los assets
         y los almacena en self.backtest_data. El índice de backtest se
         inicializa en una posición que deje suficiente historia para que
-        los indicadores técnicos funcionen.
+        los indicadores técnicos funcionen, a menos que se restaure un
+        índice previo.
 
-        REVISIÓN: Si la descarga falla para algún asset, se excluye del pool.
-        Esto podría dejar al sistema sin activos si la conexión es inestable.
+        Parámetros:
+            restore_index: Índice de restauración opcional (para reanudar tras apagón)
         """
         logger.info("=" * 60)
         logger.info("INICIALIZANDO MODO BACKTEST")
@@ -328,7 +357,13 @@ class DataFeed:
 
         # Iniciar el índice de backtest dejando margen para indicadores
         # (60 velas mínimo para que EMAs de período largo tengan datos)
-        self.backtest_index = 60
+        if restore_index is not None and restore_index >= 60:
+            self.backtest_index = min(restore_index, min_length - 1)
+            logger.info(f"Restaurando índice del backtest desde el estado guardado: {self.backtest_index}")
+        else:
+            self.backtest_index = 60
+            logger.info(f"Iniciando índice del backtest desde el valor por defecto: {self.backtest_index}")
+
         self.backtest_max_index = min_length
 
         candles_per_cycle = self.settings.get("cycle_days", 7) * \
@@ -337,9 +372,9 @@ class DataFeed:
 
         logger.info(f"Backtest inicializado:")
         logger.info(f"  Velas disponibles: {min_length}")
-        logger.info(f"  Inicio: vela {self.backtest_index}")
+        logger.info(f"  Vela actual: {self.backtest_index}")
         logger.info(f"  Velas por ciclo: {candles_per_cycle}")
-        logger.info(f"  Ciclos simulables: {total_cycles}")
+        logger.info(f"  Ciclos simulables restantes: {total_cycles}")
         logger.info("=" * 60)
 
     def _get_backtest_window(self, asset: str) -> pd.DataFrame:

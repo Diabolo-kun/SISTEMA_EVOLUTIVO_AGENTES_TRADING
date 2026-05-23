@@ -318,6 +318,10 @@ class EcosystemManager:
 
         self.generation += 1
 
+        # Guardar automáticamente el estado al final de cada ciclo semanal (resiliencia ante apagones)
+        self.save_all_states()
+        self.save_ecosystem_state()
+
     # =========================================================================
     # REPRODUCCIÓN
     # =========================================================================
@@ -438,11 +442,71 @@ class EcosystemManager:
     def save_all_states(self):
         """Guarda el estado de todos los agentes vivos en disco."""
         saved = 0
+        # Asegurarnos de limpiar archivos de agentes que murieron
+        if os.path.exists(self.state_dir):
+            all_files = os.listdir(self.state_dir)
+            active_ids = {f"{a.id}.json" for a in self.population if a.status != "DEAD"}
+            for filename in all_files:
+                if filename.endswith(".json") and filename != "ecosystem_state.json":
+                    if filename not in active_ids:
+                        os.remove(os.path.join(self.state_dir, filename))
+
         for agent in self.population:
             if agent.status != "DEAD":
                 agent.save_state(self.state_dir)
                 saved += 1
         logger.info(f"Estado guardado: {saved} agentes en {self.state_dir}/")
+
+    def save_ecosystem_state(self):
+        """
+        Guarda el estado global del EcosystemManager y del DataFeed.
+        Esto permite reanudar la simulación tras un reinicio de PC o corte de luz.
+        """
+        filepath = os.path.join(self.state_dir, "ecosystem_state.json")
+        state = {
+            "generation": self.generation,
+            "central_reserve": self.central_reserve,
+            "backtest_index": self.data_feed.backtest_index,
+            "mode": self.settings.get("mode")
+        }
+        try:
+            with open(filepath, 'w', encoding='utf-8') as f:
+                json.dump(state, f, indent=2, ensure_ascii=False)
+            logger.info(f"💾 Estado global del ecosistema guardado con éxito en {filepath}")
+        except Exception as e:
+            logger.error(f"Error guardando estado global del ecosistema: {e}")
+
+    def restore_ecosystem_state(self) -> bool:
+        """
+        Restaura el estado global del EcosystemManager y DataFeed.
+
+        Retorna:
+            True si se pudo restaurar el estado previo, False en caso contrario.
+        """
+        filepath = os.path.join(self.state_dir, "ecosystem_state.json")
+        if not os.path.exists(filepath):
+            logger.info("No se encontró ningún estado global previo. Se iniciará desde cero.")
+            return False
+
+        try:
+            with open(filepath, 'r', encoding='utf-8') as f:
+                state = json.load(f)
+
+            self.generation = state.get("generation", 0)
+            self.central_reserve = state.get("central_reserve", 0.0)
+            
+            # Guardamos el índice temporalmente para que main.py pueda pasarlo a initialize_backtest
+            self.restored_backtest_index = state.get("backtest_index")
+            
+            logger.info(
+                f"🔌 ESTADO GLOBAL RECUPERADO | Generación: {self.generation} | "
+                f"Reserva Central: ${self.central_reserve:,.2f} | "
+                f"Índice de Backtest previo: {self.restored_backtest_index}"
+            )
+            return True
+        except Exception as e:
+            logger.error(f"Error restaurando estado global del ecosistema: {e}")
+            return False
 
     def get_stats(self) -> dict:
         """Retorna estadísticas del ecosistema para monitoring."""

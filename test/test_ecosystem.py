@@ -23,18 +23,31 @@ class TestEcosystem(unittest.TestCase):
         import logging
         setup_logger(log_dir="data/test_logs", log_level=logging.WARNING)
 
-    def test_stress_4_cycles(self):
-        """Ejecutar 4 ciclos con 10 agentes y verificar que el ecosistema funciona."""
-        # Limpiar estado previo
+    @classmethod
+    def tearDownClass(cls):
+        """Liberar handlers del logger y eliminar directorios de test de forma determinista."""
+        import logging
+        logger = logging.getLogger("SEAT")
+        for handler in list(logger.handlers):
+            handler.close()
+            logger.removeHandler(handler)
+
         for d in ["data/test_state", "data/test_logs"]:
             if os.path.exists(d):
                 shutil.rmtree(d)
+
+    def test_stress_4_cycles(self):
+        """Ejecutar 4 ciclos con 10 agentes y verificar que el ecosistema funciona."""
+        # Limpiar estado de agentes previo de forma estricta (no hay bloqueos en test_state)
+        d_state = "data/test_state"
+        if os.path.exists(d_state):
+            shutil.rmtree(d_state)
 
         manager = EcosystemManager()
         # Ajustar para test rápido
         manager.settings["initial_population_size"] = 10
         manager.settings["mode"] = "BACKTEST"
-        manager.state_dir = "data/test_state"
+        manager.state_dir = d_state
         os.makedirs(manager.state_dir, exist_ok=True)
 
         # Generar datos sintéticos
@@ -58,12 +71,6 @@ class TestEcosystem(unittest.TestCase):
         # Verificaciones
         stats = manager.get_stats()
         self.assertGreaterEqual(stats["generation"], 1)
-        # Al menos algunos agentes deberían seguir vivos
-        # (no garantizado en 100% de los casos por la aleatoriedad)
-
-        # Limpiar
-        for d in ["data/test_state", "data/test_logs"]:
-            shutil.rmtree(d, ignore_errors=True)
 
 
 if __name__ == "__main__":

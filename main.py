@@ -84,7 +84,26 @@ def main():
         logger.info(f"Población sobrescrita por CLI: {args.population}")
 
     # =========================================================================
-    # 3. PREPARAR DATOS
+    # 3. CREAR O RESTAURAR POBLACIÓN Y ESTADO
+    # =========================================================================
+    restored = False
+    restored_index = None
+    if args.restore:
+        ecosystem_restored = manager.restore_ecosystem_state()
+        population_restored = manager.restore_population()
+        if ecosystem_restored or population_restored:
+            restored = True
+            restored_index = getattr(manager, "restored_backtest_index", None)
+            logger.info("Ecosistema y población restaurados correctamente desde disco.")
+        else:
+            logger.warning("No se encontraron archivos de estado previos para restaurar.")
+
+    if not restored:
+        logger.info("Iniciando simulación desde cero...")
+        manager.create_initial_population()
+
+    # =========================================================================
+    # 4. PREPARAR DATOS
     # =========================================================================
     mode = manager.settings.get("mode", "BACKTEST")
 
@@ -111,19 +130,8 @@ def main():
         else:
             logger.info("Descargando datos históricos reales...")
 
-        # Inicializar motor de backtest
-        manager.data_feed.initialize_backtest()
-
-    # =========================================================================
-    # 4. CREAR O RESTAURAR POBLACIÓN
-    # =========================================================================
-    if args.restore:
-        restored = manager.restore_population()
-        if not restored:
-            logger.info("No se encontró población previa, creando nueva...")
-            manager.create_initial_population()
-    else:
-        manager.create_initial_population()
+        # Inicializar motor de backtest pasando el índice restaurado si existe
+        manager.data_feed.initialize_backtest(restore_index=restored_index)
 
     # =========================================================================
     # 5. SIGNAL HANDLER — Guardar estado al recibir Ctrl+C
@@ -134,6 +142,7 @@ def main():
         logger.info("⛔ INTERRUPCIÓN DETECTADA — Guardando estado...")
         logger.info("=" * 60)
         manager.save_all_states()
+        manager.save_ecosystem_state()
 
         stats = manager.get_stats()
         logger.info(f"Estado final: {stats['alive']} agentes vivos, "
@@ -172,6 +181,7 @@ def main():
         # Guardar estado cada 5 ciclos (seguridad ante crashes)
         if (cycle + 1) % 5 == 0:
             manager.save_all_states()
+            manager.save_ecosystem_state()
             logger.info(f"💾 Checkpoint guardado (ciclo {cycle + 1}/{max_cycles})")
 
     # =========================================================================
@@ -184,6 +194,7 @@ def main():
 
     # Guardar estado final
     manager.save_all_states()
+    manager.save_ecosystem_state()
 
     # Resumen final
     stats = manager.get_stats()

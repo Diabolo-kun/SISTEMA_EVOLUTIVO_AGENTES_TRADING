@@ -35,6 +35,18 @@ def setup_logger(log_dir: str = "data/logs", log_level: int = logging.DEBUG) -> 
     Retorna:
         Logger configurado listo para usar
     """
+    # Asegurar soporte UTF-8 en consola de Windows para emojis y cajas de formato ASCII
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(encoding='utf-8')
+        except Exception:
+            pass
+    if hasattr(sys.stderr, "reconfigure"):
+        try:
+            sys.stderr.reconfigure(encoding='utf-8')
+        except Exception:
+            pass
+
     # Crear directorio de logs si no existe
     os.makedirs(log_dir, exist_ok=True)
 
